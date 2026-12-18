@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="224" viewBox="0 0 640 224"><title>Course Helper</title><clipPath id="frame"><rect width="640" height="224" rx="20"/></clipPath><g clip-path="url(#frame)">
+<linearGradient id="base" x2="1" y2=".38">
+<stop offset="0" stop-color="#fff2dd" stop-opacity="1"/>
+<stop offset="1" stop-color="#f6b59b" stop-opacity="1"/>
+</linearGradient>
+<rect width="640" y="0" height="224" fill="url(#base)"/>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 0H32V32H0Z" fill="none" stroke="#b54726" stroke-width="1" opacity=".12"/></pattern>
+<rect width="640" y="0" height="224" fill="url(#grid)"/>
+<text x="33" y="60" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#b54726">02   /   CIRCUITS</text>
+<text x="30" y="133" font-family="Georgia,Times New Roman,serif" font-size="52" letter-spacing="-2" fill="#582c3a">Course Helper</text>
+<path d="M35 177h76l-13 -13 m13 13 -13 13" stroke="#b54726" fill="none" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<path d="M467 12v18h-13v38h26V30h-13m0 38v49h-13v38h26v-38h-13m0 38v28h111v-28h-13v-38h26v38h-13m0-38V92H467m52 91v12m-16 0h32m-26 8h20m-14 8h8" stroke="#582c3a" fill="none" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<circle cx="467.0" cy="12.0" r="6.0" fill="#582c3a" opacity="1"/>
+<circle cx="467.0" cy="92.0" r="8.0" fill="#582c3a" opacity="1"/>
+<circle cx="519.0" cy="183.0" r="5.0" fill="#582c3a" opacity="1"/>
+<path d="M578 92h30" stroke="#b54726" fill="none" stroke-width="4" opacity="1" />
+<circle cx="608.0" cy="92.0" r="9.0" fill="#b54726" opacity="1"/>
+<rect x="565" y="117" width="26" height="38" stroke="#b54726" stroke-width="4" fill="#fac7a6"/>
+<text x="410" y="59" fill="#582c3a" font-family="Georgia,serif" font-size="30" font-style="italic">R₁</text>
+<text x="410" y="145" fill="#582c3a" font-family="Georgia,serif" font-size="30" font-style="italic">R₂</text>
+<text x="508" y="145" fill="#582c3a" font-family="Georgia,serif" font-size="30" font-style="italic">R<tspan dy="7" font-size="20">L</tspan></text>
+</g></svg>
