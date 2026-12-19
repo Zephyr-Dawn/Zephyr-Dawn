@@ -21,8 +21,18 @@ Trial registration: [NCT07084701](https://clinicaltrials.gov/study/NCT07084701)
 
 - Responsible for the EEG part of the secondary outcomes in a randomized AB/BA crossover trial: 30 healthy participants, four 16-channel recordings each, before and after sleep deprivation.
 - Built the analysis pipeline in Python and MATLAB: preprocessing, band power (δ, θ, α, β), band ratios, microstate segmentation and transition statistics, and transfer entropy.
-- Packaged the workflow into a desktop application with a manual and a synthetic demo dataset. Result: software copyright for *EEG Spectral and Microstate Statistical Analysis Software V1.0*.
+- Packaged the workflow into a desktop application with a manual and a synthetic demo dataset. Software copyright application filed for *EEG Spectral and Microstate Statistical Analysis Software V1.0* (pending).
 - Provided processed EEG data and analysis results for the hospital team's manuscript.
+
+### Projects
+
+**AI Q&A Assistant for the ZJU Student Financial Aid Service** &nbsp;&nbsp;*Dec 2025 – Jun 2026*
+Zhejiang University Student Education Practice Project (NSEP) · Rated **Excellent** at final review
+
+- Six-person team. I worked on the technical side and took part in building and testing the system.
+- The team turned scattered financial-aid policies (scholarships, hardship certification, work-study, loans) into a structured knowledge base. On top of it we built a retrieval-augmented (RAG) Q&A assistant for the official WeChat account, so students can get answers at any hour.
+- Added a web platform with keyword search, an anonymous question channel, and routing rules that send cases needing human judgment to staff instead of the AI.
+- Improved answers over several rounds of simulated questions, student trials and backend logs, adjusting how the assistant matches different phrasings and where its answers should stop.
 
 ### Selected Work
 
